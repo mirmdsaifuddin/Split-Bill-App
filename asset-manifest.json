@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Split-Bill-App/static/css/main.cff94a90.css",
+    "main.js": "/Split-Bill-App/static/js/main.4a806f17.js",
+    "index.html": "/Split-Bill-App/index.html",
+    "main.cff94a90.css.map": "/Split-Bill-App/static/css/main.cff94a90.css.map",
+    "main.4a806f17.js.map": "/Split-Bill-App/static/js/main.4a806f17.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cff94a90.css",
+    "static/js/main.4a806f17.js"
+  ]
+}
